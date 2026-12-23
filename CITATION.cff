@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below. If you use only some rows, please cite their sources too (see SOURCES.md)."
+type: dataset
+title: "Groundwater pH in Africa"
+version: "1.0"
+date-released: 2026-12-23
+authors:
+  - family-names: Siboldi
+    given-names: Rodrigo
+abstract: "7,060 published measurements of groundwater pH at 6,285 water points in 20 African countries, with coordinates and source for every row. Each row keeps the licence of its source (see LICENSE.md). Compiled with an AI assistant."
+keywords:
+  - groundwater
+  - pH
+  - Africa
+  - handpump
+  - corrosion
+  - rural water supply
+  - hydrochemistry
+  - open data
+license: CC-BY-4.0

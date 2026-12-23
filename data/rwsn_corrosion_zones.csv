@@ -1,0 +1,64 @@
+country_iso3,zone,cause_given,latitude,longitude,measurements,ph_median,pct_below_6_5,pct_below_6_5_rest_of_country,verdict
+BFA,Hauts-Bassins,,11.391,-4.029,66,6.45,50,42,acid
+BFA,Nord,,13.456,-2.25,5,5.84,60,44,acid
+BFA,Sud-Ouest,,10.381,-3.289,0,,,44,no data
+BFA,Boucle du Mouhoun,,12.475,-3.593,69,6.43,52,41,acid
+BFA,Centre-Est,,11.731,-0.287,0,,,44,no data
+BFA,Centre-Nord,,13.232,-1.034,0,,,44,no data
+BFA,Est,,12.255,1.01,11,6.83,36,45,partly acid
+BFA,Sahel,,14.019,-0.766,44,7.04,7,53,not acid
+BDI,Kirundo,,-2.551,30.167,0,,,,no data
+CMR,South-West (Modeka),,5.218,9.293,0,,,40,no data
+CMR,West (Foumbot),,5.589,10.584,0,,,40,no data
+TCD,Hadjer-Lamis (Bokoro),,12.435,16.087,16,7.15,0,3,not acid
+TCD,Logone Oriental,,8.304,16.463,0,,,3,no data
+TCD,Logone Occidental,,8.753,15.924,0,,,3,no data
+COD,"Mahagi, Ituri",saline,2.323,30.673,0,,,,no data
+COG,Niari (Kibangou),,-3.367,12.329,0,,,,no data
+CIV,Divo,,5.904,-5.639,0,,,,no data
+GMB,The Gambia,aggressive groundwater,13.383,-15.861,0,,,,no data
+ETH,Wolaita zone (Sodo),,6.849,37.699,187,6.8,30,28,partly acid
+ETH,West Gojjam zone (Mecha),,11.093,37.315,45,6.45,51,27,acid
+ETH,West Shewa zone (Ejere),,9.934,37.934,0,,,28,no data
+GHA,Northern Region,,9.353,-1.07,115,7.8,1,17,not acid
+GHA,Central Region,,5.671,-1.167,0,,,9,no data
+KEN,South coast (Kwale),,-4.12,39.063,140,6.7,29,0,partly acid
+KEN,Western Kenya,,-0.113,34.604,0,,,5,no data
+LBR,Coastal areas,iron in groundwater,5.941,-9.593,0,,,,no data
+MWI,Machinga and Balaka,partly saline,-14.922,35.416,86,6.94,17,40,partly acid
+MWI,Lilongwe,,-14.022,33.743,46,6.79,24,34,partly acid
+MWI,Nkhotakota,,-12.81,34.165,45,6.47,51,28,acid
+NER,Niger (in the past),,17.528,9.891,202,6.6,43,,partly acid
+NGA,Kebbi,,11.683,3.979,32,7.02,34,42,partly acid
+NGA,Katsina,,12.239,7.51,0,,,41,no data
+NGA,Jigawa,,11.978,9.612,0,,,41,no data
+NGA,Benue,,7.274,8.817,124,6.89,34,45,partly acid
+NGA,Niger Delta,,5.388,6.126,0,,,41,no data
+SEN,Matam,iron,15.275,-13.679,12,6.64,42,3,partly acid
+SEN,Ziguinchor,,12.753,-16.401,0,,,4,no data
+SLE,Bombali,,9.327,-12.123,0,,,,no data
+SLE,Western Area,,8.336,-13.067,0,,,,no data
+SSD,Central Equatoria,,4.89,31.459,0,,,,no data
+SSD,Northern Bahr el Ghazal,,8.917,27.038,0,,,,no data
+SDN,North Kordofan,,14.409,29.439,0,,,,no data
+SDN,North Darfur,,15.905,25.499,0,,,,no data
+SDN,River Nile,,19.026,33.063,0,,,,no data
+TZA,Morogoro,partly saline,-7.869,37.31,1,8.31,0,15,too few data
+TZA,Moshi (Kilimanjaro),partly saline,-3.734,37.646,0,,,15,no data
+TZA,Kigoma,partly saline,-4.702,30.511,0,,,15,no data
+TZA,Simiyu,partly saline,-3.135,34.185,0,,,15,no data
+TZA,Tabora,partly saline,-5.429,32.692,44,7.15,25,6,partly acid
+TZA,Kagera,partly saline,-2.172,31.274,0,,,15,no data
+TZA,Shinyanga,partly saline,-3.762,33.233,0,,,15,no data
+TZA,Mtwara,partly saline,-10.776,39.043,0,,,15,no data
+TZA,Iringa,partly saline,-7.97,35.794,1,8.15,0,15,too few data
+TZA,Dodoma,partly saline,-5.846,35.959,24,7.83,0,21,not acid
+UGA,Western Uganda,,0.443,30.523,35,6.66,26,37,partly acid
+UGA,Eastern Uganda,,1.28,33.864,100,6.46,53,32,acid
+UGA,Northern Uganda and West Nile,,2.798,32.82,326,6.79,17,59,partly acid
+ZMB,Luapula and Northern,,-10.855,30.933,0,,,9,no data
+ZMB,Western Province,,-15.686,23.631,0,,,9,no data
+ZWE,Chiredzi,,-21.405,31.848,0,,,36,no data
+ZWE,Chipinge and Chimanimani,,-20.355,32.55,0,,,36,no data
+ZWE,Tsholotsho,,-19.635,27.29,0,,,36,no data
+ZWE,Kariba,,-16.891,28.566,0,,,36,no data
