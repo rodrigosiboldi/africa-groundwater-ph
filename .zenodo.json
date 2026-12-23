@@ -1,0 +1,37 @@
+{
+  "title": "Groundwater pH in Africa",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "version": "1.0.1",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Siboldi, Rodrigo",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "<p>7,061 published measurements of groundwater pH at 6,285 water points in 20 African countries, in one table. Every row has coordinates, the exact place in its source, and the licence of that source.</p><p>Where groundwater is acid, the galvanised iron pipes of handpumps can corrode. In 2022 a report of the Rural Water Supply Network recommended a continental map of where low pH is likely. This dataset is a first step towards it. It is not a risk map: do not use it alone to choose pipe materials, and measure the pH at the site.</p><p><strong>Limits.</strong> It is not a random sample; it shows where projects worked, and 35% of the rows are from Ethiopia. Field and laboratory pH are mixed and marked. Only 285 of 5,139 districts have any measurement here.</p><p><strong>Licence.</strong> The compilation, the texts and the maps are under CC BY 4.0. Each row keeps the licence of its source (column <code>source_licence</code>); 181 rows are under CC BY-SA 4.0. See LICENSE.md.</p><p><strong>How it was made.</strong> An AI assistant (Claude, by Anthropic) searched for the sources, wrote the programs that read them and made the checks described in README.md.</p>",
+  "keywords": [
+    "groundwater",
+    "pH",
+    "Africa",
+    "handpump",
+    "corrosion",
+    "rural water supply",
+    "hydrochemistry",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.13140/RG.2.2.34086.19528",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/rodrigosiboldi/africa-groundwater-ph",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
