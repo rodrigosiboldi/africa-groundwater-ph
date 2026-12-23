@@ -1,5 +1,7 @@
 # Groundwater pH in Africa (version 1.0.1)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25573559.svg)](https://doi.org/10.5281/zenodo.25573559)
+
 7,061 published measurements of groundwater pH at 6,285 water points in 20 African countries, in one table. Every row has coordinates, the source and its licence.
 
 ![Map of the measurements](map_en.png)
@@ -62,7 +64,7 @@ Nothing else changed.
 
 ## How to cite
 
-> Siboldi, R. (2026). *Groundwater pH in Africa* (version 1.0.1) [Data set].
+> Siboldi, R. (2026). *Groundwater pH in Africa* (version 1.0.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25573560
 
 If you use only some rows, please cite their sources too. `SOURCES.md` has the citations.
 
