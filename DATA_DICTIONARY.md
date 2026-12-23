@@ -6,26 +6,26 @@ All the files are CSV with commas, in UTF-8, with the names of the columns in th
 
 ## data/groundwater_ph_africa.csv
 
-One row per measurement. 7,060 rows.
+One row per measurement. 7,061 rows.
 
 | Column | Unit | Meaning | Values | Filled |
 |---|---|---|---|---|
-| `record_id` |  | Identifier of the row in version 1.0. | `GPA000001` and following | 100% |
+| `record_id` |  | Identifier of the row. Rows that were in version 1.0 keep the same one. | `GPA000001` and following | 100% |
 | `country_iso3` |  | Country, ISO 3166-1 alpha-3 code. | 20 codes | 100% |
 | `district` |  | District that contains the point: second-level division, or first-level where there is no second. Assigned from the coordinates. | text | 100% |
 | `district_id` |  | Identifier of the district in the boundary file. The same as in `districts.csv`. | text | 100% |
 | `latitude` | decimal degrees | Latitude, WGS 84. South is negative. | -20.8283 to 35.586 | 100% |
 | `longitude` | decimal degrees | Longitude, WGS 84. West is negative. | -16.926 to 40.2282 | 100% |
-| `location_method` |  | How the position was obtained. "Corrected" means that the source had a clear mistake; `notes` says what was changed. | `published coordinates` (7,040), `published coordinates, corrected` (20) | 100% |
+| `location_method` |  | How the position was obtained. "Corrected" means that the source had a clear mistake; `notes` says what was changed. | `published coordinates` (7,038), `published coordinates, corrected` (23) | 100% |
 | `location_error_km` | km | Our estimate of the position error. 0.1 is the default for coordinates published with enough decimals. It is larger when the source rounds the coordinates, inferred them from a map or gives reasons for doubt. | 0.1 to 43 | 100% |
 | `site_id` |  | Identifier of the water point. Rows with the same coordinates, to four decimals, share it. | country code and eight characters | 100% |
 | `site_name` |  | Name of the place or water point, as in the source. Names of private owners were removed. | text; may be empty | 80% |
 | `sample_id` |  | Code of the sample or water point in the source. | text; may be empty | 84% |
 | `sample_date` |  | Date of sampling. Only the year when the day and month cannot be told apart. Two dates with a slash mean a period. | ISO 8601: `2016`, `2016-06`, `2016-06-15`, `2016-07-01/2017-11-01`; empty if not stated | 81% |
-| `water_point_type` |  | Type of water point. | `borehole` (2,898), `dug well` (1,586), `spring` (900), `borehole with handpump` (764), `unknown` (758), `well (type not stated)` (80), `monitoring well` (55), `thermal spring` (19) | 100% |
+| `water_point_type` |  | Type of water point. | `borehole` (2,899), `dug well` (1,586), `spring` (900), `borehole with handpump` (764), `unknown` (758), `well (type not stated)` (80), `monitoring well` (55), `thermal spring` (19) | 100% |
 | `depth_m` | m | Depth of the well or borehole. | 0.25 to 1545 | 32% |
 | `ph` | pH units | pH of the water. When `n_readings` is above 1, the median. | 3 to 11.8 | 100% |
-| `ph_measured_in` |  | Where the pH was measured. | `field` (3,484), `not stated` (2,011), `lab` (1,565) | 100% |
+| `ph_measured_in` |  | Where the pH was measured. | `field` (3,485), `not stated` (2,011), `lab` (1,565) | 100% |
 | `n_readings` | count | Readings behind the row. Above 1 when the source had more than four readings at that point. | 1 to 14 | 100% |
 | `ph_min` | pH units | Lowest reading. Equal to `ph` when there is one. | 3 to 11.8 | 100% |
 | `ph_max` | pH units | Highest reading. Equal to `ph` when there is one. | 3 to 11.8 | 100% |
@@ -37,7 +37,7 @@ One row per measurement. 7,060 rows.
 | `source_id` |  | Source of the row. See `sources.csv` and `SOURCES.md`. | 37 codes | 100% |
 | `source_locator` |  | Exact place in the source: file, sheet, row or page. | text | 100% |
 | `source_doi_or_link` |  | DOI or link of the source. | link | 100% |
-| `source_licence` |  | Licence of the row. See `LICENSE.md`. | `Other (Open), UNESCO IHP-WINS` (2,682), `CC-BY-4.0` (1,954), `OGL-UK-3.0` (1,069), `IAEA Terms of Use (reuse allowed with acknowledgement of IAEA)` (947), `CC-BY-3.0` (227), `CC-BY-SA-4.0` (181) | 100% |
+| `source_licence` |  | Licence of the row. See `LICENSE.md`. | `Other (Open), UNESCO IHP-WINS` (2,682), `CC-BY-4.0` (1,954), `OGL-UK-3.0` (1,070), `IAEA Terms of Use (reuse allowed with acknowledgement of IAEA)` (947), `CC-BY-3.0` (227), `CC-BY-SA-4.0` (181) | 100% |
 | `notes` |  | Remarks: corrections made here, warnings of the source, aquifer, original study. | text; may be empty | 20% |
 
 Rules used to clean the values:
@@ -64,7 +64,7 @@ One row per district, with or without data. 5,139 rows.
 | `ph_min` | pH units | Lowest pH. | 3 to 9.19 | 6% |
 | `ph_max` | pH units | Highest pH. | 4.6 to 11.8 | 6% |
 | `pct_below_6_5` | % | Share of the measurements below pH 6.5. | 0 to 100 | 6% |
-| `reading` |  | Summary in words. | `no data` (4,854), `too few (<5)` (113), `rarely acid (<10%)` (60), `some acid (10-50%)` (59), `mostly acid (>=50% below 6.5)` (53) | 100% |
+| `reading` |  | Summary in words. | `no data` (4,854), `too few (<5)` (113), `rarely acid (<10%)` (61), `some acid (10-50%)` (58), `mostly acid (>=50% below 6.5)` (53) | 100% |
 | `boundary_source` |  | Where the boundary of the district comes from. | `geoBoundaries gbOpen` (5,076), `Natural Earth` (63) | 100% |
 | `boundary_licence` |  | Licence of that boundary. | 7 values, by country | 100% |
 

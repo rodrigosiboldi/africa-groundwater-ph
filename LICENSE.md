@@ -15,7 +15,7 @@ Each row keeps the licence of its source. The column `source_licence` of `data/g
 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 1,954 | Credit, a link to the licence, and a note of any changes. |
 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | 227 | The same. |
 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | 181 | The same, **and whatever you make from these rows must keep this licence**. |
-| [Open Government Licence 3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) | 1,069 | Credit with the sentences below. |
+| [Open Government Licence 3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) | 1,070 | Credit with the sentences below. |
 | Other (Open), UNESCO IHP-WINS | 2,682 | Credit. See below. |
 | Terms of use of the IAEA | 947 | Credit to the IAEA, without suggesting that it endorses your work. See below. |
 
@@ -43,7 +43,7 @@ The IAEA does not endorse this dataset.
 
 ## Changes made to the sources
 
-The values were put in the same units and format. Series of more than four readings were reduced to their median. Repeated, impossible or doubtful values were left out. 20 positions were corrected. The column `notes` explains the changes to single rows, and `source_locator` says where to find the original value.
+The values were put in the same units and format. Series of more than four readings were reduced to their median. Repeated, impossible or doubtful values were left out. 23 positions were corrected. The column `notes` explains the changes to single rows, and `source_locator` says where to find the original value.
 
 ## Boundaries and names
 

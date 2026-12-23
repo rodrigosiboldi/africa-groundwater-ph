@@ -1,6 +1,6 @@
 # Sources
 
-7,060 rows from 37 sources, grouped by licence. The code in bold is the value of `source_id`. `LICENSE.md` explains what each licence asks for.
+7,061 rows from 37 sources, grouped by licence. The code in bold is the value of `source_id`. `LICENSE.md` explains what each licence asks for.
 
 Two of the sources (IAEA-TAOUDENI and TF-OKAVANGO) also compile older studies. For those rows, `notes` names the original study.
 
@@ -41,9 +41,9 @@ Two of the sources (IAEA-TAOUDENI and TF-OKAVANGO) also compile older studies. F
 
 ## Open Government Licence 3.0 (United Kingdom)
 
-9 sources, 1,069 rows.
+9 sources, 1,070 rows.
 
-- **BGS-AFRAM** (88 rows; GHA). Davies, J.; Cobbing, J.; MacDonald, A. M. (2019). Groundwater chemistry, hydrogeological data, geophysical investigations, borehole chippings analysis and local geology for the Afram Plains in Ghana. Investigation of low permeability rocks in sub-Saharan Africa. British Geological Survey. https://doi.org/10.5285/485a5606-c347-4b72-b8a8-9da82ff239af
+- **BGS-AFRAM** (89 rows; GHA). Davies, J.; Cobbing, J.; MacDonald, A. M. (2019). Groundwater chemistry, hydrogeological data, geophysical investigations, borehole chippings analysis and local geology for the Afram Plains in Ghana. Investigation of low permeability rocks in sub-Saharan Africa. British Geological Survey. https://doi.org/10.5285/485a5606-c347-4b72-b8a8-9da82ff239af
 - **BGS-ELNINO** (72 rows; ETH). NERC grant NE/P004881/1 (2023). Field data, hydrochemical water quality, isotope, rainfall and water level data for Kobo and Lay Gaynt, Ethiopia. National Geoscience Data Centre, accession 172918. https://webapps.bgs.ac.uk/services/ngdc/accessions/index.html#item172918
 - **BGS-HC1** (426 rows; ETH, MWI, UGA). UPGro (2022). Hidden Crisis Project, Survey 1 dataset: detailed functionality assessments of hand pump boreholes in Ethiopia, Uganda and Malawi. British Geological Survey. https://doi.org/10.5285/bca0d930-a10d-4ae8-9afc-ad1bf73de35a
 - **BGS-HC2** (140 rows; ETH, MWI, UGA). UPGro (2022). Hidden Crisis Project, Survey 2 dataset: hand pump borehole diagnostic tests in Ethiopia, Uganda and Malawi. British Geological Survey. https://doi.org/10.5285/cdbca137-0bb3-4281-b872-399a4df8e946
